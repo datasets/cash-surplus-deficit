@@ -46,5 +46,11 @@
   "title": "Cash Surplus/Deficit, in % of GDP, from 1990 to 2013.",
   "version": "2026",
   "collection": "economic-data",
-  "last_updated": "2025-10-29"
+  "last_updated": "2025-10-29",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
+  "status": "monitored"
 }
