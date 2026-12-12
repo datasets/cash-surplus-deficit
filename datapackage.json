@@ -1,5 +1,5 @@
 {
-  "description": "Repository of the data package of the Cash Surplus or Deficit, in percentage of GDP, from 1990 to 2013.",
+  "description": "Central government cash surplus or deficit as a percentage of GDP, by country, 1990 to 2014. The World Bank has archived this indicator, so the series ends in 2014.",
   "homepage": "https://www.github.com/datasets/cash-surplus-deficit/",
   "licenses": [
     {
@@ -48,9 +48,9 @@
   "collection": "economic-data",
   "last_updated": "2025-10-29",
   "upkeep": {
-    "mode": "living",
-    "refresh": "monthly",
-    "workflow": ".github/workflows/actions.yml"
+    "mode": "frozen",
+    "snapshot": "2026-12-12",
+    "reason": "The World Bank archived this indicator (GC.BAL.CASH.GD.ZS, now in WDI Database Archives); its data ends in 2014."
   },
   "status": "monitored"
 }

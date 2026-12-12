@@ -2,8 +2,6 @@ name: Update cash-surplus-deficit data
 
 on:
   # Schedule to run on the 1st day of each month
-  schedule:
-    - cron: '0 0 1 * *'
 
   # Run on push to main branch
   push:

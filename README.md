@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/cash-surplus-deficit"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Repository of the data package of the Cash Surplus or Deficit, in percentage of GDP, from 1990 to 2013.
+Central government cash surplus or deficit as a percentage of GDP, by country, 1990 to 2014.
+
+**This dataset no longer updates.** The World Bank has archived the indicator (GC.BAL.CASH.GD.ZS, now in its WDI Database Archives), so the series ends in 2014. For current budget balances use general government net lending or borrowing (% of GDP) in [IMF World Economic Outlook](https://datahub.io/core/imf-world-economic-outlook), a close but not identical measure.
 
 ## Data
 
