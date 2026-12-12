@@ -1,5 +1,5 @@
 {
-  "description": "The World Bank's archived series of central government cash surplus or deficit, labelled as a percentage of GDP, by country, 1972 to 2014. Most values cannot be shares of GDP (the US shows −371 for 2009, when its federal deficit was about 10% of GDP), so do not use them as such; for budget balances use the IMF World Economic Outlook.",
+  "description": "The World Bank's archived series of central government cash surplus or deficit, labelled as a percentage of GDP, by country, 1972 to 2014. Most values cannot be shares of GDP (the US shows \u2212371 for 2009, when its federal deficit was about 10% of GDP), so do not use them as such; for budget balances use the IMF World Economic Outlook.",
   "homepage": "https://www.github.com/datasets/cash-surplus-deficit/",
   "licenses": [
     {
