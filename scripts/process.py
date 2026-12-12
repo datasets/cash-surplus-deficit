@@ -17,7 +17,8 @@ datapackage = 'datapackage.json'
 current_year = datetime.now().year
 outheadings = ['Country Name', 'Country Code', 'Year', 'Value']
 data = 'data/cash-surp-def.csv'
-archive = "archive/cash-surp-def.csv"
+# archive/cash-surp-def.csv is the old append log of past source files (kept as history)
+archive = "archive/source-latest.csv"
 def search_files_in_cache():
     cache_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cache')
 
@@ -31,8 +32,8 @@ def search_files_in_cache():
         print("No valid files found in cache.")
         return None
     
-    # Update data in archive folder
-    with open('scripts/cache/'+filtered_files[0],'r') as firstfile, open(archive,'a') as secondfile: 
+    # Keep one copy of the latest source file in archive/
+    with open('scripts/cache/'+filtered_files[0],'r') as firstfile, open(archive,'w') as secondfile: 
         for line in firstfile: 
             secondfile.write(line)
 

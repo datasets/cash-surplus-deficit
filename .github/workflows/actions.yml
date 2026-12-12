@@ -1,20 +1,8 @@
 name: Update cash-surplus-deficit data
 
 on:
-  # Schedule to run on the 1st day of each month
-
-  # Run on push to main branch
-  push:
-    branches:
-      - main
-
-  # Run on pull requests targeting the main branch
-  pull_request:
-    branches:
-      - main
-
-  # Allows manual triggering of the workflow
-  workflow_dispatch: 
+  # Frozen dataset (source archived): run by hand only
+  workflow_dispatch:
 
 jobs:
   build:
