@@ -1,29 +1,16 @@
 <a className="gh-badge" href="https://datahub.io/core/cash-surplus-deficit"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Central government cash surplus or deficit as a percentage of GDP, by country, 1990 to 2014.
+The World Bank's archived series of central government cash surplus or deficit, labelled as a percentage of GDP, by country, 1972 to 2014.
 
-**This dataset no longer updates.** The World Bank has archived the indicator (GC.BAL.CASH.GD.ZS, now in its WDI Database Archives), so the series ends in 2014. For current budget balances use general government net lending or borrowing (% of GDP) in [IMF World Economic Outlook](https://datahub.io/core/imf-world-economic-outlook), a close but not identical measure.
+**Do not use these values as shares of GDP.** Most of them cannot be: half of all countries' 1990 figures exceed 28% of GDP either way, and the United States shows −371 for 2009, when its federal deficit was about 10% of GDP. This is how the World Bank's own archived file reads (indicator GC.BAL.CASH.GD.ZS, moved to its WDI Database Archives), so the error is in the source, not the copy. The series no longer updates. For budget balances use general government net lending or borrowing (% of GDP) in [IMF World Economic Outlook](https://datahub.io/core/imf-world-economic-outlook).
 
 ## Data
 
-Data comes originally from World Bank.
+`data/cash-surp-def.csv`: one row per country and year, with `Country Name`, `Country Code`, `Year` and `Value` as published by the World Bank.
 
 ## Preparation
 
-To update the current package from its source, simply run `make` from your terminal. It should update the package automatically, unless there were some changes in the source.
-
-```bash
-# Run make
-make
-
-# Cleanup
-make clean
-```
-
-## Automation
-
-Up-to-date (auto-updates every year) cash-surplus-deficit dataset could be found on the datahub.io:
-https://datahub.io/core/cash-surplus-deficit
+`python scripts/process.py` downloads the archived World Bank file and rebuilds the CSV.
 
 ## License
 

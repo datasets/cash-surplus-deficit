@@ -1,5 +1,5 @@
 {
-  "description": "Central government cash surplus or deficit as a percentage of GDP, by country, 1990 to 2014. The World Bank has archived this indicator, so the series ends in 2014.",
+  "description": "The World Bank's archived series of central government cash surplus or deficit, labelled as a percentage of GDP, by country, 1972 to 2014. Most values cannot be shares of GDP (the US shows −371 for 2009, when its federal deficit was about 10% of GDP), so do not use them as such; for budget balances use the IMF World Economic Outlook.",
   "homepage": "https://www.github.com/datasets/cash-surplus-deficit/",
   "licenses": [
     {
@@ -43,7 +43,7 @@
       }
     }
   ],
-  "title": "Cash Surplus/Deficit, in % of GDP, from 1990 to 2013.",
+  "title": "Cash Surplus or Deficit by Country, 1972 to 2014 (World Bank archive, unreliable)",
   "version": "2026",
   "collection": "economic-data",
   "last_updated": "2025-10-29",
