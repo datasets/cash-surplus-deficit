@@ -1,5 +1,5 @@
 {
-  "description": "Greece ran a central government deficit of 18% of GDP in 2009, and the US and UK passed 11%, the deepest for both since the figures begin in 1972. Central government cash surplus or deficit as a share of GDP for about 160 countries and 25 country groups, 1972 to 2014, from the last usable release of a series the World Bank has since withdrawn.",
+  "description": "Greece ran a central government deficit of 18% of GDP in 2009, and the US and UK passed 11%, the deepest for both since the figures begin in 1972. Central government cash surplus or deficit as a share of GDP for about 150 countries and 30 country groups, 1972 to 2014, from the last usable release of a series the World Bank has since withdrawn.",
   "homepage": "https://www.github.com/datasets/cash-surplus-deficit/",
   "licenses": [
     {
@@ -29,7 +29,7 @@
             "type": "string"
           },
           {
-            "description": "Calendar year",
+            "description": "Year (some countries report by fiscal year)",
             "name": "Year",
             "type": "year"
           },
@@ -50,12 +50,12 @@
   "upkeep": {
     "mode": "frozen",
     "snapshot": "2026-12-26",
-    "reason": "The World Bank withdrew this indicator at the end of 2016; its data ends in 2014."
+    "reason": "The World Bank withdrew this indicator in December 2016; its data ends in 2014."
   },
   "status": "monitored",
   "sources": [
     {
-      "title": "World Bank, WDI Database Archives: Cash surplus/deficit (% of GDP), GC.BAL.CASH.GD.ZS, release of October 2016",
+      "title": "World Bank, WDI Database Archives: Cash surplus/deficit (% of GDP), GC.BAL.CASH.GD.ZS, release of November 2016",
       "path": "https://databank.worldbank.org/source/wdi-database-archives"
     }
   ],
@@ -63,7 +63,7 @@
     {
       "name": "deficits-since-1995",
       "title": "Greece's deficit reached 18% of GDP in 2009, and the US and UK passed 11%",
-      "description": "Central government cash surplus or deficit, % of GDP, 1995 to 2014. Below zero is a deficit. Germany's dip in 1995 is a one-off, when it took on the debts of the East German privatisation agency. Source: World Bank, October 2016 release.",
+      "description": "Central government cash surplus or deficit, % of GDP, 1995 to 2014. Below zero is a deficit. Germany's dip in 1995 is a one-off, when it took on the debts of the East German privatisation agency. Source: World Bank, November 2016 release.",
       "resources": [
         "cash-surp-def"
       ],
