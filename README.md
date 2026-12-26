@@ -7,7 +7,7 @@ Greece ran a central government deficit of 18% of GDP in 2009, and the US and UK
 `data/cash-surp-def.csv`: one row per country (or group) and year.
 
 - `Country Name`, `Country Code`: World Bank name and three-letter code. Groups such as the euro area, the world and low-income countries are included; leave them out before adding or averaging countries.
-- `Year`: 1972 to 2014. Most countries start in 1990 or later, and about 50 have a figure for 2014.
+- `Year`: 1972 to 2014. Most countries start in 1990 or later, and 45 have a figure for 2014.
 - `Value`: cash surplus (positive) or deficit (negative), % of GDP.
 
 ## Before you use it

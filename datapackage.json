@@ -61,9 +61,9 @@
   ],
   "views": [
     {
-      "name": "deficits-since-1990",
+      "name": "deficits-since-1995",
       "title": "Greece's deficit reached 18% of GDP in 2009, and the US and UK passed 11%",
-      "description": "Central government cash surplus or deficit, % of GDP, 1990 to 2014. Below zero is a deficit. Greece has no figures for 1991 to 1994. Source: World Bank, October 2016 release.",
+      "description": "Central government cash surplus or deficit, % of GDP, 1995 to 2014. Below zero is a deficit. Germany's dip in 1995 is a one-off, when it took on the debts of the East German privatisation agency. Source: World Bank, October 2016 release.",
       "resources": [
         "cash-surp-def"
       ],
@@ -80,7 +80,7 @@
         },
         "transform": [
           {
-            "filter": "indexof(['USA','GBR','GRC','DEU'], datum['Country Code']) >= 0 && toNumber(datum['Year']) >= 1990"
+            "filter": "indexof(['USA','GBR','GRC','DEU'], datum['Country Code']) >= 0 && toNumber(datum['Year']) >= 1995"
           },
           {
             "calculate": "toNumber(datum['Value'])",
@@ -121,8 +121,7 @@
                   "format": "d"
                 },
                 "scale": {
-                  "domain": [
-                    1990,
+                  "domain": [1995,
                     2014
                   ],
                   "nice": false
