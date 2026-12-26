@@ -1,19 +1,23 @@
-<a className="gh-badge" href="https://datahub.io/core/cash-surplus-deficit"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
+Greece ran a central government deficit of 18% of GDP in 2009, and the US and UK passed 11%, the deepest for both since the figures begin in 1972. This is the World Bank's central government cash surplus or deficit as a share of GDP, for about 160 countries and 25 country groups, 1972 to 2014.
 
-The World Bank's archived series of central government cash surplus or deficit, labelled as a percentage of GDP, by country, 1972 to 2014.
-
-**Do not use these values as shares of GDP.** Most of them cannot be: half of all countries' 1990 figures exceed 28% of GDP either way, and the United States shows −371 for 2009, when its federal deficit was about 10% of GDP. This is how the World Bank's own archived file reads (indicator GC.BAL.CASH.GD.ZS, moved to its WDI Database Archives), so the error is in the source, not the copy. The series no longer updates. For budget balances use general government net lending or borrowing (% of GDP) in [IMF World Economic Outlook](https://datahub.io/core/imf-world-economic-outlook).
+**The values changed on 26 December 2026.** Until then this dataset held the file the World Bank still offers for download, whose values cannot be shares of GDP (it shows the US at −371 for 2009). The data now comes from the World Bank's October 2016 release, the last with usable values, where the US figure for 2009 is −11.8. If you downloaded the file before that date, please replace it.
 
 ## Data
 
-`data/cash-surp-def.csv`: one row per country and year, with `Country Name`, `Country Code`, `Year` and `Value` as published by the World Bank.
+`data/cash-surp-def.csv`: one row per country (or group) and year.
 
-## Preparation
+- `Country Name`, `Country Code`: World Bank name and three-letter code. Groups such as the euro area, the world and low-income countries are included; leave them out before adding or averaging countries.
+- `Year`: 1972 to 2014. Most countries start in 1990 or later, and about 50 have a figure for 2014.
+- `Value`: cash surplus (positive) or deficit (negative), % of GDP.
 
-`python scripts/process.py` downloads the archived World Bank file and rebuilds the CSV.
+## Before you use it
 
-## License
+- **Central government only**, so spending and borrowing by states, regions and towns are left out. For federal countries such as Germany the total public balance can be quite different.
+- **Some extreme values are real one-offs**: Kuwait's −204% in 1991 (the Gulf War), Ireland's −32% in 2010 (bank rescues). One was plainly an error in the source, San Marino's 3,333% for 1995, and is left out.
+- **The series ended.** The World Bank withdrew it at the end of 2016. For current figures use general government net lending or borrowing in [IMF World Economic Outlook](https://datahub.io/core/imf-world-economic-outlook).
 
-All data is licensed under the Open Data Commons Public Domain Dedication and License. All code is licensed under the MIT/BSD license.
+## Source and licence
 
-Note that while no credit is formally required a link back or credit to Rufus Pollock and the Open Knowledge Foundation is much appreciated.
+World Bank, World Development Indicators, indicator GC.BAL.CASH.GD.ZS (from the IMF's Government Finance Statistics), October 2016 release, read from the [WDI Database Archives](https://databank.worldbank.org/source/wdi-database-archives). Licence: [Creative Commons Attribution 4.0](https://datacatalog.worldbank.org/public-licenses). The files in `archive/` are the earlier, unusable downloads, kept as history.
+
+`python scripts/process.py` rebuilds the file.
