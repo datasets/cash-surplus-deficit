@@ -1,4 +1,4 @@
-Greece ran a central government deficit of 18% of GDP in 2009, and the US and UK passed 11%, the deepest for both since the figures begin in 1972. This is the World Bank's central government cash surplus or deficit as a share of GDP, for about 150 countries and 30 country groups, 1972 to 2014.
+Kuwait's government ran a deficit twice the size of the country's whole economy in 1991. In 2009 the US and UK passed 11% of GDP, the deepest for both since the figures begin in 1972. This is the World Bank's central government cash surplus or deficit as a share of GDP, for about 150 countries and 30 country groups, 1972 to 2014.
 
 **The values changed on 26 December 2026.** Until then this dataset held the file the World Bank still offers for download, whose values cannot be shares of GDP (it shows the US at −371 for 2009). The data now comes from the World Bank's November 2016 release, the last with usable values, where the US figure for 2009 is −11.8. If you downloaded the file before that date, please replace it.
 
